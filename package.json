@@ -1,0 +1,40 @@
+{
+  "name": "nursing-station-scheduling-board",
+  "version": "1.0.0",
+  "description": "护理站缺口排班白板 - 面向护理站班次缺口与交接事项运营的交互式业务工具",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0",
+    "pinia": "^2.1.7",
+    "naive-ui": "^2.38.1",
+    "idb": "^8.0.0",
+    "date-fns": "^3.6.0",
+    "@vicons/ionicons5": "^0.12.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0",
+    "typescript": "~5.4.0",
+    "vue-tsc": "^2.0.6",
+    "@types/node": "^20.11.30",
+    "vitest": "^1.4.0",
+    "@vue/test-utils": "^2.4.5",
+    "@vitest/coverage-v8": "^1.4.0",
+    "jsdom": "^24.0.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.3.1",
+    "@typescript-eslint/parser": "^7.3.1",
+    "eslint-plugin-vue": "^9.23.0"
+  }
+}
